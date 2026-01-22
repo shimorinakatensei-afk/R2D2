@@ -20,7 +20,7 @@ The script utilizes the `tkinter` standard library to interact with the window m
 
 1.  **Clone the repository**
     ```bash
-    git clone [https://github.com/YOUR_USERNAME/r2d2-takeover.git](https://github.com/YOUR_USERNAME/r2d2-takeover.git)
+    git clone git clone https://github.com/shimorinakatensei-afk/R2D2.git https://github.com/shimorinakatensei-afk/R2D2
     ```
 
 2.  **Run the payload**
